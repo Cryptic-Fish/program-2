@@ -1,4 +1,4 @@
-#Gregory Mertens CIT 144
+
 #Sept. 8th 2025
 #Program for Program 2 Assignment
 #Program that presents a combo of random
@@ -100,3 +100,4 @@ def main():
 
 
 main()
+
